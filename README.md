@@ -181,6 +181,7 @@
 - **[agent-skills](https://github.com/simota/agent-skills)** - Agent skills collection
 - **[cc-skills](https://github.com/terrylica/cc-skills)** - Claude Code skills
 - **[DevOps-Security-Agent-Skills](https://github.com/BagelHole/DevOps-Security-Agent-Skills)** - DevOps security skills
+- **[devops-skills](https://github.com/anmolnagpal/devops-skills)** - 21 skills that review Terraform, Kubernetes, Docker, CI/CD, security and cloud cost, reporting findings with stable rule IDs.
 - **[cacheforge-skills](https://github.com/cacheforge-ai/cacheforge-skills)** - CacheForge skills
 - **[claude-code-plugins-plus-skills](https://github.com/jeremylongshore/claude-code-plugins-plus-skills)** - Claude Code plugins
 - **[TRAE-Skills](https://github.com/HighMark-31/TRAE-Skills)** - TRAE skills collection
